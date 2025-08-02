@@ -1,0 +1,91 @@
+.editorContainer {
+  width: 80%;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: linear-gradient(135deg, #4b0082, #8e44ad); /* Violet gradient */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  border-radius: 12px;
+  color: #f5e6cc; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.editor {
+  background-color: #2e2e2e;
+  color: #fef9e7; 
+  padding: 1rem;
+  min-height: 180px;
+  border-radius: 10px;
+  border: 1px solid #a77bf3;
+  white-space: pre-wrap;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+}
+
+.highlightBtn {
+  padding: 0.6rem 1.2rem;
+  background-color: #d4af37; 
+  color: #4b0082; 
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.highlightBtn:hover {
+  background-color: #f1c40f; 
+}
+
+.preview {
+  white-space: pre-wrap;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  border: 1px solid #a77bf3;
+  font-family: 'Courier New', Courier, monospace;
+  color: #f8f3e6;
+}
+
+.mark {
+  background-color: #f1c40f; 
+  color: #4b0082; 
+  font-weight: bold;
+  padding: 0 2px;
+  border-radius: 3px;
+}
+
+.savedHighlightsContainer {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  border: 1px solid #a77bf3;
+}
+
+.savedHighlightsContainer h4 {
+  margin-bottom: 0.8rem;
+  color: #f1c40f; 
+}
+
+.highlightList {
+  list-style: square;
+  padding-left: 20px;
+  font-size: 1.2rem;
+  color: #fef9e7; 
+}
+
+.removeBtn {
+  background: transparent;
+  border: none;
+  color: #f1c40f;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.removeBtn:hover {
+  color: #ff4d4d;
+}
